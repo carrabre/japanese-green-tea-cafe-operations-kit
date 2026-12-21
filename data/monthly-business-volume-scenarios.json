@@ -1,0 +1,105 @@
+{
+  "dataset": "monthly-business-volume-scenarios",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "interactive_planner": "https://www.prefecturestea.com/wholesale#order-planner",
+  "row_count": 12,
+  "data": [
+    {
+      "segment": "Coffee shop (starter)",
+      "pattern": "10 hot 5 g pots + 10 iced 200 ml (10 g/L) / day",
+      "days_per_month": 25,
+      "monthly_kg": 1.75,
+      "monthly_lb": 3.86,
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-green-tea-for-coffee-shops"
+    },
+    {
+      "segment": "Cafe (hot pots only)",
+      "pattern": "40 hot 5 g pots / day",
+      "days_per_month": 25,
+      "monthly_kg": 5,
+      "monthly_lb": 11.02,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 200 ml light cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 200 ml (10 g/L) / day",
+      "days_per_month": 25,
+      "monthly_kg": 3.5,
+      "monthly_lb": 7.72,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 200 ml full cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 200 ml (15 g/L) / day",
+      "days_per_month": 25,
+      "monthly_kg": 4,
+      "monthly_lb": 8.82,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 250 ml light cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 250 ml (10 g/L) / day",
+      "days_per_month": 25,
+      "monthly_kg": 3.75,
+      "monthly_lb": 8.27,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 250 ml full cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 250 ml (15 g/L) / day",
+      "days_per_month": 25,
+      "monthly_kg": 4.375,
+      "monthly_lb": 9.65,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Restaurant (standard iced tea)",
+      "pattern": "10 L cold brew / day at 10 g/L",
+      "days_per_month": 25,
+      "monthly_kg": 2.5,
+      "monthly_lb": 5.51,
+      "guide_url": "https://www.prefecturestea.com/learn/wholesale-green-tea-for-restaurants"
+    },
+    {
+      "segment": "Restaurant (bold iced tea)",
+      "pattern": "10 L cold brew / day at 15 g/L",
+      "days_per_month": 25,
+      "monthly_kg": 3.75,
+      "monthly_lb": 8.27,
+      "guide_url": "https://www.prefecturestea.com/learn/wholesale-green-tea-for-restaurants"
+    },
+    {
+      "segment": "Company office pantry (50 cups/day)",
+      "pattern": "50 light 3 g cups / workday",
+      "days_per_month": 20,
+      "monthly_kg": 3,
+      "monthly_lb": 6.61,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels"
+    },
+    {
+      "segment": "Hotel breakfast service",
+      "pattern": "40 hot 5 g breakfast pots / day",
+      "days_per_month": 30,
+      "monthly_kg": 6,
+      "monthly_lb": 13.23,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels"
+    },
+    {
+      "segment": "Specialty grocer (2-SKU Kyushu display)",
+      "pattern": "60 retail packs of 50 g / month",
+      "days_per_month": 30,
+      "monthly_kg": 3,
+      "monthly_lb": 6.61,
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-green-tea-for-retail-stores"
+    },
+    {
+      "segment": "High-turn specialty grocery",
+      "pattern": "100 retail packs of 50 g / month",
+      "days_per_month": 30,
+      "monthly_kg": 5,
+      "monthly_lb": 11.02,
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-green-tea-for-retail-stores"
+    }
+  ]
+}

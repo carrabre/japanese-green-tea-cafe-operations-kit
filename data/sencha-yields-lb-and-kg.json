@@ -1,0 +1,87 @@
+{
+  "dataset": "sencha-yields-lb-and-kg",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "conversion_constants": {
+    "grams_per_us_lb": 453.59237,
+    "grams_per_kg": 1000,
+    "pounds_per_kg": 2.204623,
+    "liters_per_us_gallon": 3.785412
+  },
+  "canonical_guide": "https://www.prefecturestea.com/learn/cups-per-pound-of-loose-leaf-green-tea",
+  "row_count": 8,
+  "data": [
+    {
+      "service_mode": "Hot 5 g pot (200 ml)",
+      "dose_grams": 5,
+      "yield_per_lb": 90.7,
+      "yield_per_kg": 200,
+      "unit_label": "fresh pots",
+      "commercial_fit": "Full-strength specialty cafe kyusu or table pot (75 C / 167 F)",
+      "source_authority": "Prefectures / JETRO"
+    },
+    {
+      "service_mode": "Hot 5 g pot + 2nd hot steep",
+      "dose_grams": 5,
+      "yield_per_lb": 181.4,
+      "yield_per_kg": 400,
+      "unit_label": "poured cups",
+      "commercial_fit": "Dine-in tea service offering complimentary hot water refill",
+      "source_authority": "Prefectures / JETRO"
+    },
+    {
+      "service_mode": "Light 3 g mug / office cup",
+      "dose_grams": 3,
+      "yield_per_lb": 151.2,
+      "yield_per_kg": 333.3,
+      "unit_label": "cups",
+      "commercial_fit": "Corporate break room or lighter single mug pour",
+      "source_authority": "Prefectures"
+    },
+    {
+      "service_mode": "Small 2 g traditional cup",
+      "dose_grams": 2,
+      "yield_per_lb": 226.8,
+      "yield_per_kg": 500,
+      "unit_label": "cups",
+      "commercial_fit": "Small 6-8 oz teacup service",
+      "source_authority": "Arithmetic from 453.592 g/lb"
+    },
+    {
+      "service_mode": "Cold brew standard (10 g/L)",
+      "dose_grams": 10,
+      "yield_per_lb": 45.4,
+      "yield_per_kg": 100,
+      "unit_label": "liters (~12.0 gal/lb; ~26.4 gal/kg)",
+      "commercial_fit": "JETRO standard overnight refrigerated cold brew (8-10 h)",
+      "source_authority": "JETRO"
+    },
+    {
+      "service_mode": "Cold brew stronger (15 g/L)",
+      "dose_grams": 15,
+      "yield_per_lb": 30.2,
+      "yield_per_kg": 66.7,
+      "unit_label": "liters (~8.0 gal/lb; ~17.6 gal/kg)",
+      "commercial_fit": "JETRO bold iced sencha poured over heavy ice",
+      "source_authority": "JETRO"
+    },
+    {
+      "service_mode": "250 ml iced pour (10 g/L cold brew)",
+      "dose_grams": 2.5,
+      "yield_per_lb": 181.4,
+      "yield_per_kg": 400,
+      "unit_label": "250 ml pours before ice/retention",
+      "commercial_fit": "Restaurant & cafe iced green tea by the glass",
+      "source_authority": "JETRO"
+    },
+    {
+      "service_mode": "50 g retail pouch",
+      "dose_grams": 50,
+      "yield_per_lb": 9.07,
+      "yield_per_kg": 20,
+      "unit_label": "50 g retail packs",
+      "commercial_fit": "Specialty grocery & cafe retail shelf stocking",
+      "source_authority": "Prefectures"
+    }
+  ]
+}

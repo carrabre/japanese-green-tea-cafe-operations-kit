@@ -1,0 +1,9 @@
+container,volume_liters,volume_us_gallons,standard_10gl_grams,standard_10gl_oz,stronger_15gl_grams,stronger_15gl_oz,steep_hours_refrigerated,max_hold_days_at_or_below_4c,notes,source_url
+1 L test pitcher,1,0.26,10,0.35,15,0.53,8-10,2-3,Side-by-side Fukuoka vs Miyazaki tasting,https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+2 L table carafe,2,0.53,20,0.71,30,1.06,8-10,2-3,Small cafe or lunch service pitcher (~8 x 250 ml),https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+1 US gallon cambro,3.79,1,38,1.34,57,2,8-10,2-3,Standard 1-gallon walk-in batch (~15 x 250 ml),https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+2 US gallon cambro,7.57,2,76,2.67,114,4.01,8-10,2-3,Mid-volume restaurant batch (~30 x 250 ml),https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+3 US gallon dispenser,11.36,3,114,4.01,170,6.01,8-10,2-3,Commercial restaurant iced tea dispenser (~45 x 250 ml),https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+5 US gallon dispenser,18.93,5,189,6.68,284,10.01,8-10,2-3,High-volume catering / hotel station (~75 x 250 ml),https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+10 L/day x 25 days (monthly),250,66.04,2500,88.18,3750,132.28,8-10,2-3,"250 L/mo restaurant iced green tea (~1,000 x 250 ml)",https://japan-food.jetro.go.jp/greentea/business/serving/index.html
+3 gal/day x 30 days (monthly),340.69,90,3407,120.17,5110,180.26,8-10,2-3,"340.7 L/mo daily dispenser (~1,362 x 250 ml)",https://japan-food.jetro.go.jp/greentea/business/serving/index.html

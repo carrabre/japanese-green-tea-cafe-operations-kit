@@ -1,0 +1,80 @@
+{
+  "dataset": "us-green-tea-import-and-retail-compliance",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "disclaimer": "Informational reference compiled from primary public FDA, CFR, Federal Register, and USITC sources—not legal or customs brokerage advice.",
+  "canonical_guide": "https://www.prefecturestea.com/learn/importing-japanese-green-tea-to-usa",
+  "row_count": 10,
+  "data": [
+    {
+      "topic": "Foreign Food Facility Registration",
+      "authority": "US FDA",
+      "rule_citation": "21 CFR Part 1 Subpart H",
+      "requirement_summary": "Foreign manufacturer, processor, or packer must register with FDA, designate a US Agent, and renew biennially (Oct-Dec of even-numbered years).",
+      "source_url": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/registration-food-facilities-and-other-submissions"
+    },
+    {
+      "topic": "FDA Prior Notice — Land by road",
+      "authority": "US FDA / CBP",
+      "rule_citation": "21 CFR 1.279(a)(1)",
+      "requirement_summary": "Confirmed by FDA no less than 2 hours before arriving at the port of arrival.",
+      "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/pdf/CFR-2024-title21-vol1-sec1-279.pdf"
+    },
+    {
+      "topic": "FDA Prior Notice — Rail or Air",
+      "authority": "US FDA / CBP",
+      "rule_citation": "21 CFR 1.279(a)(2)-(3)",
+      "requirement_summary": "Confirmed by FDA no less than 4 hours before arriving at the port of arrival.",
+      "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/pdf/CFR-2024-title21-vol1-sec1-279.pdf"
+    },
+    {
+      "topic": "FDA Prior Notice — Water (Ocean)",
+      "authority": "US FDA / CBP",
+      "rule_citation": "21 CFR 1.279(a)(4)",
+      "requirement_summary": "Confirmed by FDA no less than 8 hours before port arrival (file <=30 calendar days early via ABI/ACE/ITDS or <=15 days via FDA PNSI).",
+      "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/pdf/CFR-2024-title21-vol1-sec1-279.pdf"
+    },
+    {
+      "topic": "FDA Prior Notice — International Mail",
+      "authority": "US FDA / CBP",
+      "rule_citation": "21 CFR 1.279(c),(e)",
+      "requirement_summary": "Must be submitted prior to dispatch; PN Confirmation Number must appear on CN22/CN23 Customs Declaration.",
+      "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/pdf/CFR-2024-title21-vol1-sec1-279.pdf"
+    },
+    {
+      "topic": "FSMA Foreign Supplier Verification Program (FSVP)",
+      "authority": "US FDA",
+      "rule_citation": "21 CFR Part 1 Subpart L",
+      "requirement_summary": "Commercial US importer of record verifies foreign food safety compliance via hazard analysis and supplier evaluations.",
+      "source_url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-foreign-supplier-verification-programs-fsvp-importers-food-humans-and-animals"
+    },
+    {
+      "topic": "US Retail Tea Packaging Mandatory Elements",
+      "authority": "US FDA",
+      "rule_citation": "FDA Food Labeling Guide",
+      "requirement_summary": "Statement of identity, dual metric/US customary net quantity in bottom 30% of PDP, ingredient list, and manufacturer/packer/distributor name & address.",
+      "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-food-labeling-guide"
+    },
+    {
+      "topic": "Plain Tea Nutrition Facts Exemption",
+      "authority": "US FDA",
+      "rule_citation": "21 CFR 101.9(j)(4)",
+      "requirement_summary": "Plain, unflavored tea leaves with insignificant amounts of required nutrients are generally exempt from Nutrition Facts if no nutrient/health claims appear.",
+      "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol2/pdf/CFR-2024-title21-vol2-sec101-9.pdf"
+    },
+    {
+      "topic": "US Tariff — Unflavored Green Tea (HTS 0902.10.90 / 0902.20.90)",
+      "authority": "USITC / USTR",
+      "rule_citation": "HTSUS Chapter 9",
+      "requirement_summary": "0% normal duty (<=3 kg packs under 0902.10.90; >3 kg bulk under 0902.20.90); exempt from July 2026 12.5% Section 301 tariffs on Japan.",
+      "source_url": "https://web.archive.org/web/20250827144743/https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%209"
+    },
+    {
+      "topic": "$800 De Minimis Exemption Suspension",
+      "authority": "US CBP / Federal Register",
+      "rule_citation": "FR 2026-12670",
+      "requirement_summary": "$800 de minimis suspended worldwide Aug 29, 2025 (interim customs rule effective June 24, 2026); small courier orders still need customs entry.",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm"
+    }
+  ]
+}

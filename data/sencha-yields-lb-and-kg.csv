@@ -1,0 +1,9 @@
+service_mode,dose_grams,yield_per_lb,yield_per_kg,unit_label,commercial_fit,source_authority
+Hot 5 g pot (200 ml),5,90.7,200,fresh pots,Full-strength specialty cafe kyusu or table pot (75 C / 167 F),Prefectures / JETRO
+Hot 5 g pot + 2nd hot steep,5,181.4,400,poured cups,Dine-in tea service offering complimentary hot water refill,Prefectures / JETRO
+Light 3 g mug / office cup,3,151.2,333.3,cups,Corporate break room or lighter single mug pour,Prefectures
+Small 2 g traditional cup,2,226.8,500,cups,Small 6-8 oz teacup service,Arithmetic from 453.592 g/lb
+Cold brew standard (10 g/L),10,45.4,100,liters (~12.0 gal/lb; ~26.4 gal/kg),JETRO standard overnight refrigerated cold brew (8-10 h),JETRO
+Cold brew stronger (15 g/L),15,30.2,66.7,liters (~8.0 gal/lb; ~17.6 gal/kg),JETRO bold iced sencha poured over heavy ice,JETRO
+250 ml iced pour (10 g/L cold brew),2.5,181.4,400,250 ml pours before ice/retention,Restaurant & cafe iced green tea by the glass,JETRO
+50 g retail pouch,50,9.07,20,50 g retail packs,Specialty grocery & cafe retail shelf stocking,Prefectures

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Japanese Green Tea Café, Restaurant & Retail Operations Open Kit"
+message: "If you cite these Japanese green tea yield tables, cold-brew batch ratios, or US compliance references, please cite Prefectures Tea."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com/wholesale"
+repository-code: "https://github.com/carrabre/japanese-green-tea-cafe-operations-kit"
+url: "https://www.prefecturestea.com/wholesale"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - japanese-green-tea
+  - sencha
+  - wholesale
+  - cafe-operations
+  - restaurant-iced-tea
+  - hospitality
+  - open-data

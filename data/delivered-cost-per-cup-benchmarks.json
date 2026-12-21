@@ -1,0 +1,131 @@
+{
+  "dataset": "delivered-cost-per-cup-benchmarks",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "disclaimer": "Illustrative quote-comparison arithmetic only—not Prefectures wholesale pricing. Request a quote for actual bulk rates.",
+  "interactive_calculator": "https://www.prefecturestea.com/wholesale#cost-per-cup",
+  "canonical_guide": "https://www.prefecturestea.com/learn/cafe-green-tea-cost-per-cup",
+  "row_count": 10,
+  "data": [
+    {
+      "input_unit": "USD_per_kg",
+      "input_quote_usd": 40,
+      "equivalent_usd_per_kg": 40,
+      "equivalent_usd_per_lb": 18.14,
+      "hot_5g_pot_usd": 0.2,
+      "light_3g_cup_usd": 0.12,
+      "cold_1l_10gl_usd": 0.4,
+      "cold_1l_15gl_usd": 0.6,
+      "iced_250ml_10gl_usd": 0.1,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_kg",
+      "input_quote_usd": 60,
+      "equivalent_usd_per_kg": 60,
+      "equivalent_usd_per_lb": 27.22,
+      "hot_5g_pot_usd": 0.3,
+      "light_3g_cup_usd": 0.18,
+      "cold_1l_10gl_usd": 0.6,
+      "cold_1l_15gl_usd": 0.9,
+      "iced_250ml_10gl_usd": 0.15,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_kg",
+      "input_quote_usd": 80,
+      "equivalent_usd_per_kg": 80,
+      "equivalent_usd_per_lb": 36.29,
+      "hot_5g_pot_usd": 0.4,
+      "light_3g_cup_usd": 0.24,
+      "cold_1l_10gl_usd": 0.8,
+      "cold_1l_15gl_usd": 1.2,
+      "iced_250ml_10gl_usd": 0.2,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_kg",
+      "input_quote_usd": 100,
+      "equivalent_usd_per_kg": 100,
+      "equivalent_usd_per_lb": 45.36,
+      "hot_5g_pot_usd": 0.5,
+      "light_3g_cup_usd": 0.3,
+      "cold_1l_10gl_usd": 1,
+      "cold_1l_15gl_usd": 1.5,
+      "iced_250ml_10gl_usd": 0.25,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_kg",
+      "input_quote_usd": 120,
+      "equivalent_usd_per_kg": 120,
+      "equivalent_usd_per_lb": 54.43,
+      "hot_5g_pot_usd": 0.6,
+      "light_3g_cup_usd": 0.36,
+      "cold_1l_10gl_usd": 1.2,
+      "cold_1l_15gl_usd": 1.8,
+      "iced_250ml_10gl_usd": 0.3,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_lb",
+      "input_quote_usd": 20,
+      "equivalent_usd_per_kg": 44.09,
+      "equivalent_usd_per_lb": 20,
+      "hot_5g_pot_usd": 0.2205,
+      "light_3g_cup_usd": 0.1323,
+      "cold_1l_10gl_usd": 0.4409,
+      "cold_1l_15gl_usd": 0.6614,
+      "iced_250ml_10gl_usd": 0.1102,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_lb",
+      "input_quote_usd": 30,
+      "equivalent_usd_per_kg": 66.14,
+      "equivalent_usd_per_lb": 30,
+      "hot_5g_pot_usd": 0.3307,
+      "light_3g_cup_usd": 0.1984,
+      "cold_1l_10gl_usd": 0.6614,
+      "cold_1l_15gl_usd": 0.9921,
+      "iced_250ml_10gl_usd": 0.1653,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_lb",
+      "input_quote_usd": 40,
+      "equivalent_usd_per_kg": 88.18,
+      "equivalent_usd_per_lb": 40,
+      "hot_5g_pot_usd": 0.4409,
+      "light_3g_cup_usd": 0.2646,
+      "cold_1l_10gl_usd": 0.8818,
+      "cold_1l_15gl_usd": 1.3228,
+      "iced_250ml_10gl_usd": 0.2205,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_lb",
+      "input_quote_usd": 50,
+      "equivalent_usd_per_kg": 110.23,
+      "equivalent_usd_per_lb": 50,
+      "hot_5g_pot_usd": 0.5512,
+      "light_3g_cup_usd": 0.3307,
+      "cold_1l_10gl_usd": 1.1023,
+      "cold_1l_15gl_usd": 1.6535,
+      "iced_250ml_10gl_usd": 0.2756,
+      "illustrative_arithmetic_only": true
+    },
+    {
+      "input_unit": "USD_per_lb",
+      "input_quote_usd": 60,
+      "equivalent_usd_per_kg": 132.28,
+      "equivalent_usd_per_lb": 60,
+      "hot_5g_pot_usd": 0.6614,
+      "light_3g_cup_usd": 0.3968,
+      "cold_1l_10gl_usd": 1.3228,
+      "cold_1l_15gl_usd": 1.9842,
+      "iced_250ml_10gl_usd": 0.3307,
+      "illustrative_arithmetic_only": true
+    }
+  ]
+}

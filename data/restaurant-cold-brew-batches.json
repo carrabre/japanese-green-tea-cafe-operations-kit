@@ -1,0 +1,113 @@
+{
+  "dataset": "restaurant-cold-brew-batches",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "canonical_guide": "https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants",
+  "row_count": 8,
+  "data": [
+    {
+      "container": "1 L test pitcher",
+      "volume_liters": 1,
+      "volume_us_gallons": 0.26,
+      "standard_10gl_grams": 10,
+      "standard_10gl_oz": 0.35,
+      "stronger_15gl_grams": 15,
+      "stronger_15gl_oz": 0.53,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "Side-by-side Fukuoka vs Miyazaki tasting",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "2 L table carafe",
+      "volume_liters": 2,
+      "volume_us_gallons": 0.53,
+      "standard_10gl_grams": 20,
+      "standard_10gl_oz": 0.71,
+      "stronger_15gl_grams": 30,
+      "stronger_15gl_oz": 1.06,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "Small cafe or lunch service pitcher (~8 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "1 US gallon cambro",
+      "volume_liters": 3.79,
+      "volume_us_gallons": 1,
+      "standard_10gl_grams": 38,
+      "standard_10gl_oz": 1.34,
+      "stronger_15gl_grams": 57,
+      "stronger_15gl_oz": 2,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "Standard 1-gallon walk-in batch (~15 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "2 US gallon cambro",
+      "volume_liters": 7.57,
+      "volume_us_gallons": 2,
+      "standard_10gl_grams": 76,
+      "standard_10gl_oz": 2.67,
+      "stronger_15gl_grams": 114,
+      "stronger_15gl_oz": 4.01,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "Mid-volume restaurant batch (~30 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "3 US gallon dispenser",
+      "volume_liters": 11.36,
+      "volume_us_gallons": 3,
+      "standard_10gl_grams": 114,
+      "standard_10gl_oz": 4.01,
+      "stronger_15gl_grams": 170,
+      "stronger_15gl_oz": 6.01,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "Commercial restaurant iced tea dispenser (~45 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "5 US gallon dispenser",
+      "volume_liters": 18.93,
+      "volume_us_gallons": 5,
+      "standard_10gl_grams": 189,
+      "standard_10gl_oz": 6.68,
+      "stronger_15gl_grams": 284,
+      "stronger_15gl_oz": 10.01,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "High-volume catering / hotel station (~75 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "10 L/day x 25 days (monthly)",
+      "volume_liters": 250,
+      "volume_us_gallons": 66.04,
+      "standard_10gl_grams": 2500,
+      "standard_10gl_oz": 88.18,
+      "stronger_15gl_grams": 3750,
+      "stronger_15gl_oz": 132.28,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "250 L/mo restaurant iced green tea (~1,000 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    },
+    {
+      "container": "3 gal/day x 30 days (monthly)",
+      "volume_liters": 340.69,
+      "volume_us_gallons": 90,
+      "standard_10gl_grams": 3407,
+      "standard_10gl_oz": 120.17,
+      "stronger_15gl_grams": 5110,
+      "stronger_15gl_oz": 180.26,
+      "steep_hours_refrigerated": "8-10",
+      "max_hold_days_at_or_below_4c": "2-3",
+      "notes": "340.7 L/mo daily dispenser (~1,362 x 250 ml)",
+      "source_url": "https://japan-food.jetro.go.jp/greentea/business/serving/index.html"
+    }
+  ]
+}
