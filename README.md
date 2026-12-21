@@ -120,6 +120,9 @@ Embed Prefectures' interactive monthly sencha volume and `$/kg` / `$/lb` leaf co
 - **Kyushu Origin Comparison:** [Fukuoka deep-steamed vs. Miyazaki Nichinan-Midori sencha](https://www.prefecturestea.com/learn/fukuoka-vs-miyazaki-sencha)
 - **Supplier Evaluation:** [How to choose a US Japanese green tea wholesale supplier](https://www.prefecturestea.com/learn/japanese-green-tea-wholesale-guide)
 - **US Import Compliance:** [Importing wholesale Japanese green tea to USA: FDA Prior Notice, FSVP & tariffs](https://www.prefecturestea.com/learn/importing-japanese-green-tea-to-usa)
+- **Sushi Bars & Ramen Shops:** [Wholesale Japanese green tea for sushi restaurants & ramen shops](https://www.prefecturestea.com/learn/japanese-green-tea-for-sushi-and-ramen)
+- **Café Sample Cupping SOP:** [4-phase wholesale Japanese green tea tasting protocol](https://www.prefecturestea.com/learn/wholesale-green-tea-tasting-protocol)
+- **Spas, Wellness & Corporate Gifts:** [Wholesale green tea for spas, wellness studios & corporate gifts](https://www.prefecturestea.com/learn/wholesale-green-tea-for-spas-and-gifts)
 
 ---
 
