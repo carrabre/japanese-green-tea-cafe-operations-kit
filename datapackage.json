@@ -1,0 +1,97 @@
+{
+  "profile": "tabular-data-package",
+  "name": "japanese-green-tea-cafe-operations-kit",
+  "title": "Japanese Green Tea Café, Restaurant & Retail Operations Open Dataset",
+  "description": "Loose-leaf sencha yields per lb/kg, delivered cost-per-cup benchmarks, restaurant 1–5 gallon cold-brew batch ratios (JETRO 10–15 g/L), monthly hospitality volume scenarios, and US FDA/CBP import compliance checklist.",
+  "homepage": "https://www.prefecturestea.com/wholesale",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prefectures Tea Wholesale Japanese Green Tea Hub",
+      "path": "https://www.prefecturestea.com/wholesale"
+    },
+    {
+      "title": "JETRO Japanese Green Tea Business & Serving Guides",
+      "path": "https://www.jetro.go.jp/en/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sencha-yields-lb-and-kg-csv",
+      "path": "data/sencha-yields-lb-and-kg.csv",
+      "title": "Loose-leaf sencha cup/pot yields per lb and per kg by service mode",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "sencha-yields-lb-and-kg-json",
+      "path": "data/sencha-yields-lb-and-kg.json",
+      "title": "Loose-leaf sencha yields per lb and kg (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "delivered-cost-per-cup-benchmarks-csv",
+      "path": "data/delivered-cost-per-cup-benchmarks.csv",
+      "title": "Wholesale $/lb and $/kg unit-economics benchmarks for hot pot and iced green tea",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "delivered-cost-per-cup-benchmarks-json",
+      "path": "data/delivered-cost-per-cup-benchmarks.json",
+      "title": "Delivered cost-per-cup benchmarks (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "restaurant-cold-brew-batches-csv",
+      "path": "data/restaurant-cold-brew-batches.csv",
+      "title": "Commercial 1–5 gallon cold-brew green tea batch scaling (10–15 g/L)",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "restaurant-cold-brew-batches-json",
+      "path": "data/restaurant-cold-brew-batches.json",
+      "title": "Commercial cold-brew batch scaling (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "monthly-business-volume-scenarios-csv",
+      "path": "data/monthly-business-volume-scenarios.csv",
+      "title": "12 monthly café, restaurant, office, and hotel sencha volume scenarios",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "monthly-business-volume-scenarios-json",
+      "path": "data/monthly-business-volume-scenarios.json",
+      "title": "Monthly hospitality sencha volume scenarios (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "us-green-tea-import-and-retail-compliance-csv",
+      "path": "data/us-green-tea-import-and-retail-compliance.csv",
+      "title": "US FDA Prior Notice, FSVP, labeling, and CBP import compliance checklist",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "us-green-tea-import-and-retail-compliance-json",
+      "path": "data/us-green-tea-import-and-retail-compliance.json",
+      "title": "US green tea import and retail compliance checklist (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
