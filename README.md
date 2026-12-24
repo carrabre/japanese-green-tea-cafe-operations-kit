@@ -120,6 +120,9 @@ Embed Prefectures' interactive monthly sencha volume and `$/kg` / `$/lb` leaf co
 - **Kyushu Origin Comparison:** [Fukuoka deep-steamed vs. Miyazaki Nichinan-Midori sencha](https://www.prefecturestea.com/learn/fukuoka-vs-miyazaki-sencha)
 - **Supplier Evaluation:** [How to choose a US Japanese green tea wholesale supplier](https://www.prefecturestea.com/learn/japanese-green-tea-wholesale-guide)
 - **US Import Compliance:** [Importing wholesale Japanese green tea to USA: FDA Prior Notice, FSVP & tariffs](https://www.prefecturestea.com/learn/importing-japanese-green-tea-to-usa)
+- **Matcha Export & Wholesale Price Index:** [Japanese matcha price per kg (Japan Customs & Kyoto auction data)](https://www.prefecturestea.com/matcha-price-per-kg) · [October 2026 monthly report](https://www.prefecturestea.com/matcha-price-per-kg/october-2026) · [2026 matcha price shock analysis](https://www.prefecturestea.com/stories/matcha-price-shock-2026)
+- **Retail vs. Café Tin Benchmark:** [Interactive Matcha Price Checker (per gram / per serving)](https://www.prefecturestea.com/matcha-price-checker)
+- **Hosted MCP & Agent Discovery:** Keyless Streamable HTTP MCP at `https://www.prefecturestea.com/mcp` ([Agents & MCP directory](https://www.prefecturestea.com/agents))
 
 ---
 
