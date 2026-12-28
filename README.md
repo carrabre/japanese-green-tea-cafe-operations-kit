@@ -13,7 +13,9 @@ Compiled from primary public **JETRO**, **MAFF**, **US FDA (21 CFR 1.279 & 101.9
 - **Interactive `$/kg` & `$/lb` Leaf Cost-per-Cup Calculator:** [prefecturestea.com/wholesale#cost-per-cup](https://www.prefecturestea.com/wholesale#cost-per-cup)
 - **Free Zero-Tracking Embeddable Calculator Widget:** [prefecturestea.com/embed/wholesale-calculator](https://www.prefecturestea.com/embed/wholesale-calculator)
 
-> **Commercial pricing note:** Cost-per-serving tables in this kit use strictly illustrative delivered quote benchmarks (`$40–$120/kg` and `$20–$60/lb`) so operators can compare any supplier's quote on equal footing. Prefectures' actual US wholesale pricing, minimum order quantities, pack sizes, sample options, and lead times for Kyushu Fukuoka deep-steamed and Miyazaki Nichinan-Midori sencha are confirmed by quote at [prefecturestea.com/wholesale#request-quote](https://www.prefecturestea.com/wholesale#request-quote).
+> **Commercial pricing note:** Cost-per-serving tables in this kit use strictly illustrative delivered quote benchmarks (`$40–$120/kg` and `$20–$60/lb`) so operators can compare any supplier's quote on equal footing. Prefectures' actual US wholesale pricing and pack sizes are confirmed by quote at [prefecturestea.com/wholesale#request-quote](https://www.prefecturestea.com/wholesale#request-quote).
+
+> **Prefectures wholesale terms:** The minimum wholesale order is 1 kg in total, and you can split it between Fukuoka deep-steamed and Miyazaki Nichinan-Midori sencha, 500 g each. To taste first, buy both 50 g retail packs; their price is credited toward your first wholesale order. Wholesale orders leave California within 2 business days.
 
 ---
 
