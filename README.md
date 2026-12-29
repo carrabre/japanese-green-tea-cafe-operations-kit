@@ -1,14 +1,14 @@
 # Japanese Green Tea Café, Restaurant & Retail Operations Open Kit
 
-[![Release v1.0.0](https://img.shields.io/github/v/release/carrabre/japanese-green-tea-cafe-operations-kit?label=Download%20Spec%20Card%20%26%20CSVs&color=2f5a3e)](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/tag/v1.0.0)
-[![Datasets: 48 Verified Rows](https://img.shields.io/badge/data-48%20verified%20rows-4a6d45)](#files-included)
+[![Release v1.1.0](https://img.shields.io/github/v/release/carrabre/japanese-green-tea-cafe-operations-kit?label=Download%20Spec%20Card%20%26%20CSVs&color=2f5a3e)](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/tag/v1.1.0)
+[![Datasets: 56 Verified Rows](https://img.shields.io/badge/data-56%20verified%20rows-4a6d45)](#files-included)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2f5a3e)](LICENSE)
 
-Clean, machine-readable CSV & JSON operational datasets — plus a printable back-of-house barista & kitchen spec card PNG — for **US cafés, coffee shops, restaurants, hotels, corporate offices, and specialty grocery stores** planning loose-leaf Japanese green tea (sencha) programs.
+Clean, machine-readable CSV & JSON operational datasets — plus a printable back-of-house barista & kitchen spec card PNG — for **US cafés, coffee shops, restaurants, hotels, corporate offices, and specialty grocery stores** sourcing wholesale loose-leaf Japanese green tea (sencha).
 
 Compiled from primary public **JETRO**, **MAFF**, **US FDA (21 CFR 1.279 & 101.9)**, **USITC HTSUS Chapter 9**, **Tokyo Metropolitan Government**, and **Nakamura Tokichi** references.
 
-- **Download printable back-of-house spec card PNG:** [`cafe-sencha-wholesale-spec-card.png`](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/download/v1.0.0/cafe-sencha-wholesale-spec-card.png)
+- **Download printable back-of-house spec card PNG:** [`cafe-sencha-wholesale-spec-card.png`](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/download/v1.1.0/cafe-sencha-wholesale-spec-card.png)
 - **Interactive Monthly Volume Planner & Quote Desk:** [prefecturestea.com/wholesale](https://www.prefecturestea.com/wholesale) ([Markdown spec](https://www.prefecturestea.com/wholesale.md))
 - **Interactive `$/kg` & `$/lb` Leaf Cost-per-Cup Calculator:** [prefecturestea.com/wholesale#cost-per-cup](https://www.prefecturestea.com/wholesale#cost-per-cup)
 - **Free Zero-Tracking Embeddable Calculator Widget:** [prefecturestea.com/embed/wholesale-calculator](https://www.prefecturestea.com/embed/wholesale-calculator)
@@ -22,8 +22,23 @@ Compiled from primary public **JETRO**, **MAFF**, **US FDA (21 CFR 1.279 & 101.9
 ## Preview — Printable Back-of-House Sencha Spec Card
 
 <p align="center">
-  <img src="dist/cafe-sencha-wholesale-spec-card.png" alt="Printable Back-of-House Japanese Sencha Wholesale Spec Card covering Fukuoka deep-steamed (40s) and Miyazaki Nichinan-Midori (60s), JETRO 10-15 g/L cold brew, monthly café sizing, and storage rules" width="680" />
+  <img src="dist/cafe-sencha-wholesale-spec-card.png" alt="Printable Back-of-House Japanese Sencha Wholesale Spec Card covering Fukuoka deep-steamed (40s) and Miyazaki Nichinan-Midori (60s), JETRO 10-15 g/L cold brew, monthly café sizing, 1 kg MOQ, tasting credit, and 2-business-day California dispatch" width="680" />
 </p>
+
+---
+
+## US Wholesale Japanese Green Tea Supplier Quick-Spec (California Dispatch · 1 kg Minimum)
+
+Full machine-readable specification in [`data/us-wholesale-sencha-supplier-spec.csv`](data/us-wholesale-sencha-supplier-spec.csv) and [`data/us-wholesale-sencha-supplier-spec.json`](data/us-wholesale-sencha-supplier-spec.json).
+
+| Wholesale Attribute | Prefectures Tea US Specification | Reference |
+| :--- | :--- | :--- |
+| **Minimum Order (MOQ)** | **1 kg total (2.2 lb)** — split allowed (**500 g Fukuoka + 500 g Miyazaki**) | [Order Planner](https://www.prefecturestea.com/wholesale#order-planner) |
+| **Sample Tasting & Credit** | Order both 50 g retail packs to taste side-by-side; **tasting pack price is credited toward your first wholesale order** | [Tasting Protocol](https://www.prefecturestea.com/learn/wholesale-green-tea-tasting-protocol) |
+| **US Domestic Dispatch** | **Leaves California within 2 business days** | [Quote Desk](https://www.prefecturestea.com/wholesale#request-quote) |
+| **Kyushu Loose Leaf Origins** | **Fukuoka** deep-steamed (*fukamushi*, 40 s steep) & **Miyazaki** Nichinan-Midori (60 s steep) | [Origin Comparison](https://www.prefecturestea.com/learn/fukuoka-vs-miyazaki-sencha) |
+| **US Business Channels** | Cafés, coffee shops, sushi & ramen restaurants, hotels, corporate offices, spas & specialty retail | [Wholesale Hub](https://www.prefecturestea.com/wholesale) |
+| **Per-Kg Pricing & Pack Sizes** | Confirmed by quote via online form or email (no hidden minimum beyond 1 kg) | [Request Quote](https://www.prefecturestea.com/wholesale#request-quote) |
 
 ---
 
@@ -68,6 +83,7 @@ Steep in carbon-filtered cold water for **8–10 hours refrigerated**, strain cl
 | [`data/restaurant-cold-brew-batches.csv`](data/restaurant-cold-brew-batches.csv) / [`.json`](data/restaurant-cold-brew-batches.json) | 8 | JETRO 10–15 g/L cold brew scaled from 1 L to 5-gallon dispensers & monthly foodservice kg |
 | [`data/monthly-business-volume-scenarios.csv`](data/monthly-business-volume-scenarios.csv) / [`.json`](data/monthly-business-volume-scenarios.json) | 12 | Monthly kg & lb planning scenarios for coffee shops, cafés, restaurants, offices, hotels, and grocers |
 | [`data/us-green-tea-import-and-retail-compliance.csv`](data/us-green-tea-import-and-retail-compliance.csv) / [`.json`](data/us-green-tea-import-and-retail-compliance.json) | 10 | Verified FDA Facility Registration, `21 CFR 1.279` Prior Notice timings, FSVP, `21 CFR 101.9(j)(4)` labeling, HTS `0902`, and `$800` de minimis status |
+| [`data/us-wholesale-sencha-supplier-spec.csv`](data/us-wholesale-sencha-supplier-spec.csv) / [`.json`](data/us-wholesale-sencha-supplier-spec.json) | 8 | Prefectures US wholesale specification: 1 kg MOQ (split 500 g each), tasting pack credit, 2-business-day California dispatch, Kyushu origins, and quote desk |
 | [`dist/cafe-sencha-wholesale-spec-card.png`](dist/cafe-sencha-wholesale-spec-card.png) | — | Printable 1-page back-of-house barista & kitchen spec card PNG |
 
 ---

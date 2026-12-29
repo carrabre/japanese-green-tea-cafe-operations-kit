@@ -8,12 +8,15 @@ authors:
 repository-code: "https://github.com/carrabre/japanese-green-tea-cafe-operations-kit"
 url: "https://www.prefecturestea.com/wholesale"
 license: "CC-BY-4.0"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2026-12-29"
 keywords:
   - japanese-green-tea
+  - japanese-green-tea-supplier
   - sencha
+  - bulk-sencha
   - wholesale
+  - california-wholesale
   - cafe-operations
   - restaurant-iced-tea
   - hospitality

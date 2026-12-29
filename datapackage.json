@@ -4,7 +4,7 @@
   "title": "Japanese Green Tea Café, Restaurant & Retail Operations Open Dataset",
   "description": "Loose-leaf sencha yields per lb/kg, delivered cost-per-cup benchmarks, restaurant 1–5 gallon cold-brew batch ratios (JETRO 10–15 g/L), monthly hospitality volume scenarios, and US FDA/CBP import compliance checklist.",
   "homepage": "https://www.prefecturestea.com/wholesale",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -90,6 +90,20 @@
       "name": "us-green-tea-import-and-retail-compliance-json",
       "path": "data/us-green-tea-import-and-retail-compliance.json",
       "title": "US green tea import and retail compliance checklist (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "us-wholesale-sencha-supplier-spec-csv",
+      "path": "data/us-wholesale-sencha-supplier-spec.csv",
+      "title": "Prefectures Tea US wholesale sencha supplier specification (1 kg MOQ, California dispatch, tasting credit)",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "us-wholesale-sencha-supplier-spec-json",
+      "path": "data/us-wholesale-sencha-supplier-spec.json",
+      "title": "Prefectures Tea US wholesale sencha supplier specification (JSON)",
       "format": "json",
       "mediatype": "application/json"
     }

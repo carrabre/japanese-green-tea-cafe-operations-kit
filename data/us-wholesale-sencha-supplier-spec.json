@@ -1,0 +1,50 @@
+{
+  "dataset": "us-wholesale-sencha-supplier-spec",
+  "version": "1.1.0",
+  "license": "CC-BY-4.0",
+  "quote_desk": "https://www.prefecturestea.com/wholesale#request-quote",
+  "pricing_policy": "Per-kilogram wholesale pricing is confirmed by quote; illustrative $/kg benchmarks remain in delivered-cost-per-cup-benchmarks.csv.",
+  "row_count": 8,
+  "data": [
+    {
+      "attribute": "US Wholesale Supplier & Channels",
+      "specification": "Prefectures Tea — US wholesale loose-leaf Japanese green tea for cafés, coffee shops, sushi & ramen restaurants, hotels, offices, spas, and specialty grocers",
+      "canonical_url": "https://www.prefecturestea.com/wholesale"
+    },
+    {
+      "attribute": "Minimum Order Quantity (MOQ)",
+      "specification": "1 kg total (2.2 lb); split orders allowed (500 g Fukuoka + 500 g Miyazaki)",
+      "canonical_url": "https://www.prefecturestea.com/wholesale#order-planner"
+    },
+    {
+      "attribute": "Sample Tasting & First-Order Credit",
+      "specification": "Order one 50 g retail pack of Fukuoka sencha and one 50 g pack of Miyazaki sencha to evaluate side-by-side; tasting pack price is credited toward your first wholesale order",
+      "canonical_url": "https://www.prefecturestea.com/learn/wholesale-green-tea-tasting-protocol"
+    },
+    {
+      "attribute": "US Domestic Dispatch Window",
+      "specification": "Wholesale orders leave California within 2 business days",
+      "canonical_url": "https://www.prefecturestea.com/wholesale#request-quote"
+    },
+    {
+      "attribute": "Origin 1 — Fukuoka Deep-Steamed Sencha",
+      "specification": "Kyushu fukamushi loose leaf; sweet steamed greens, full body & umami; 5 g / 200 ml at 75°C (167°F) for 40 s (fine-mesh strainer); 10–15 g/L cold brew",
+      "canonical_url": "https://www.prefecturestea.com/product/sencha-fukuoaka"
+    },
+    {
+      "attribute": "Origin 2 — Miyazaki Nichinan-Midori Sencha",
+      "specification": "Kyushu Nichinan-Midori loose leaf; grassy, crisp aroma & lightly sweet finish; 5 g / 200 ml at 75°C (167°F) for 60 s; 10–15 g/L cold brew",
+      "canonical_url": "https://www.prefecturestea.com/product/sencha-miyazaki"
+    },
+    {
+      "attribute": "Wholesale Pricing & Pack Sizes",
+      "specification": "Per-kilogram wholesale pricing, pack formats, and shipping cost confirmed by quote via online inquiry form or email",
+      "canonical_url": "https://www.prefecturestea.com/wholesale#request-quote"
+    },
+    {
+      "attribute": "US Tariff & Retail Labeling Reference",
+      "specification": "Unflavored green tea enters US at 0% base duty under HTS 0902; plain unflavored tea leaves exempt from Nutrition Facts under 21 CFR 101.9(j)(4)",
+      "canonical_url": "https://www.prefecturestea.com/learn/importing-japanese-green-tea-to-usa"
+    }
+  ]
+}
