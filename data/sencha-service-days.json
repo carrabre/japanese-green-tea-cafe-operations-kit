@@ -1,0 +1,120 @@
+{
+  "dataset": "sencha-service-days",
+  "version": "1.2.0",
+  "license": "CC-BY-4.0",
+  "starting_grams": 1000,
+  "method": "Divide 1000 g by daily dry leaf use and round down to complete service days. For 3 US gallon batches use the rounded kitchen dose.",
+  "assumptions": "Count fresh portions once. Use water volume before straining. Excludes waste, tastings and stock held in reserve. Calculate separate teas separately.",
+  "planner": "https://www.prefecturestea.com/wholesale#order-planner",
+  "row_count": 12,
+  "data": [
+    {
+      "segment": "Coffee shop (starter)",
+      "pattern": "10 hot 5 g pots + 10 iced 200 ml (10 g/L) / day",
+      "daily_grams": 70,
+      "full_service_days_per_kg": 14,
+      "grams_left_after_full_days": 20,
+      "seven_service_days_grams": 490,
+      "guide_url": "https://www.prefecturestea.com/learn/japanese-green-tea-for-coffee-shops"
+    },
+    {
+      "segment": "Cafe (hot pots only)",
+      "pattern": "40 hot 5 g pots / day",
+      "daily_grams": 200,
+      "full_service_days_per_kg": 5,
+      "grams_left_after_full_days": 0,
+      "seven_service_days_grams": 1400,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 200 ml light cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 200 ml (10 g/L) / day",
+      "daily_grams": 140,
+      "full_service_days_per_kg": 7,
+      "grams_left_after_full_days": 20,
+      "seven_service_days_grams": 980,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 200 ml full cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 200 ml (15 g/L) / day",
+      "daily_grams": 160,
+      "full_service_days_per_kg": 6,
+      "grams_left_after_full_days": 40,
+      "seven_service_days_grams": 1120,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 250 ml light cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 250 ml (10 g/L) / day",
+      "daily_grams": 150,
+      "full_service_days_per_kg": 6,
+      "grams_left_after_full_days": 100,
+      "seven_service_days_grams": 1050,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Cafe (mixed 250 ml full cold brew)",
+      "pattern": "20 hot 5 g pots + 20 iced 250 ml (15 g/L) / day",
+      "daily_grams": 175,
+      "full_service_days_per_kg": 5,
+      "grams_left_after_full_days": 125,
+      "seven_service_days_grams": 1225,
+      "guide_url": "https://www.prefecturestea.com/learn/how-much-sencha-does-a-cafe-need"
+    },
+    {
+      "segment": "Restaurant (standard iced tea)",
+      "pattern": "10 L cold brew / day at 10 g/L",
+      "daily_grams": 100,
+      "full_service_days_per_kg": 10,
+      "grams_left_after_full_days": 0,
+      "seven_service_days_grams": 700,
+      "guide_url": "https://www.prefecturestea.com/learn/wholesale-green-tea-for-restaurants"
+    },
+    {
+      "segment": "Restaurant (bold iced tea)",
+      "pattern": "10 L cold brew / day at 15 g/L",
+      "daily_grams": 150,
+      "full_service_days_per_kg": 6,
+      "grams_left_after_full_days": 100,
+      "seven_service_days_grams": 1050,
+      "guide_url": "https://www.prefecturestea.com/learn/wholesale-green-tea-for-restaurants"
+    },
+    {
+      "segment": "Company office pantry (50 cups/day)",
+      "pattern": "50 light 3 g cups / workday",
+      "daily_grams": 150,
+      "full_service_days_per_kg": 6,
+      "grams_left_after_full_days": 100,
+      "seven_service_days_grams": 1050,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels"
+    },
+    {
+      "segment": "Hotel breakfast service",
+      "pattern": "40 hot 5 g breakfast pots / day",
+      "daily_grams": 200,
+      "full_service_days_per_kg": 5,
+      "grams_left_after_full_days": 0,
+      "seven_service_days_grams": 1400,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels"
+    },
+    {
+      "segment": "Restaurant (3 US gallon dispenser)",
+      "pattern": "1 batch per day at 114 g per 3 US gallons of water",
+      "daily_grams": 114,
+      "full_service_days_per_kg": 8,
+      "grams_left_after_full_days": 88,
+      "seven_service_days_grams": 798,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants"
+    },
+    {
+      "segment": "Restaurant (3 US gallon dispenser)",
+      "pattern": "1 batch per day at 170 g per 3 US gallons of water",
+      "daily_grams": 170,
+      "full_service_days_per_kg": 5,
+      "grams_left_after_full_days": 150,
+      "seven_service_days_grams": 1190,
+      "guide_url": "https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants"
+    }
+  ]
+}

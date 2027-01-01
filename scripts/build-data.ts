@@ -192,7 +192,7 @@ writeDataset("restaurant-cold-brew-batches", batchRows, {
 	canonical_guide: "https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants",
 });
 
-const scenarioRows = [
+const serviceScenarios = [
 	{
 		segment: "Coffee shop (starter)",
 		pattern: "10 hot 5 g pots + 10 iced 200 ml (10 g/L) / day",
@@ -273,6 +273,10 @@ const scenarioRows = [
 		monthly_lb: Number((6.0 * POUNDS_PER_KG).toFixed(2)),
 		guide_url: "https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels",
 	},
+];
+
+const scenarioRows = [
+	...serviceScenarios,
 	{
 		segment: "Specialty grocer (2-SKU Kyushu display)",
 		pattern: "60 retail packs of 50 g / month",
@@ -296,6 +300,50 @@ writeDataset("monthly-business-volume-scenarios", scenarioRows, {
 	version: "1.0.0",
 	license: "CC-BY-4.0",
 	interactive_planner: "https://www.prefecturestea.com/wholesale#order-planner",
+});
+
+// Keep retail inventory out of daily brewing estimates. Each daily menu uses
+// one pooled stock of dry leaf. Calculate each origin separately if needed.
+const dispenser = batchRows.find((row) => row.container === "3 US gallon dispenser");
+if (!dispenser) throw new Error("Missing 3 US gallon recipe");
+
+const dailyMenus = [
+	...serviceScenarios.map(({ segment, pattern, days_per_month, monthly_kg, guide_url }) => ({
+		segment,
+		pattern,
+		daily_grams: (monthly_kg * KG_GRAMS) / days_per_month,
+		guide_url,
+	})),
+	...[dispenser.standard_10gl_grams, dispenser.stronger_15gl_grams].map((dose) => ({
+		segment: "Restaurant (3 US gallon dispenser)",
+		pattern: `1 batch per day at ${dose} g per 3 US gallons of water`,
+		daily_grams: dose,
+		guide_url: "https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants",
+	})),
+];
+
+const serviceDays = dailyMenus.map(({ segment, pattern, daily_grams, guide_url }) => {
+	if (!Number.isFinite(daily_grams) || daily_grams <= 0) throw new Error(`Check the dose for ${segment}`);
+	const fullDays = Math.floor(KG_GRAMS / daily_grams);
+	return {
+		segment,
+		pattern,
+		daily_grams,
+		full_service_days_per_kg: fullDays,
+		grams_left_after_full_days: KG_GRAMS - fullDays * daily_grams,
+		seven_service_days_grams: 7 * daily_grams,
+		guide_url,
+	};
+});
+
+writeDataset("sencha-service-days", serviceDays, {
+	dataset: "sencha-service-days",
+	version: "1.2.0",
+	license: "CC-BY-4.0",
+	starting_grams: KG_GRAMS,
+	method: "Divide 1000 g by daily dry leaf use and round down to complete service days. For 3 US gallon batches use the rounded kitchen dose.",
+	assumptions: "Count fresh portions once. Use water volume before straining. Excludes waste, tastings and stock held in reserve. Calculate separate teas separately.",
+	planner: "https://www.prefecturestea.com/wholesale#order-planner",
 });
 
 const complianceRows = [
@@ -448,4 +496,4 @@ writeDataset("us-wholesale-sencha-supplier-spec", supplierSpecRows, {
 	pricing_policy: "Per-kilogram wholesale pricing is confirmed by quote; illustrative $/kg benchmarks remain in delivered-cost-per-cup-benchmarks.csv.",
 });
 
-console.log("Generated 6 CSV + 6 JSON datasets in data/.");
+console.log("Generated 7 CSV + 7 JSON datasets in data/.");

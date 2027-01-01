@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "japanese-green-tea-cafe-operations-kit",
   "title": "Japanese Green Tea Café, Restaurant & Retail Operations Open Dataset",
-  "description": "Loose-leaf sencha yields per lb/kg, delivered cost-per-cup benchmarks, restaurant 1–5 gallon cold-brew batch ratios (JETRO 10–15 g/L), monthly hospitality volume scenarios, and US FDA/CBP import compliance checklist.",
+  "description": "Loose-leaf sencha yields per lb/kg, delivered cost-per-cup benchmarks, restaurant 1–5 gallon cold-brew batch ratios (JETRO 10–15 g/L), monthly hospitality volume scenarios, full service days per kilogram, and US FDA/CBP import compliance checklist.",
   "homepage": "https://www.prefecturestea.com/wholesale",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -104,6 +104,20 @@
       "name": "us-wholesale-sencha-supplier-spec-json",
       "path": "data/us-wholesale-sencha-supplier-spec.json",
       "title": "Prefectures Tea US wholesale sencha supplier specification (JSON)",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "sencha-service-days-csv",
+      "path": "data/sencha-service-days.csv",
+      "title": "Full service days per kg of sencha for 12 daily menus (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "sencha-service-days-json",
+      "path": "data/sencha-service-days.json",
+      "title": "Full service days per kg of sencha for 12 daily menus (JSON)",
       "format": "json",
       "mediatype": "application/json"
     }

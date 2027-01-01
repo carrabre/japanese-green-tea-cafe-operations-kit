@@ -1,13 +1,14 @@
 # Japanese Green Tea Café, Restaurant & Retail Operations Open Kit
 
-[![Release v1.1.0](https://img.shields.io/github/v/release/carrabre/japanese-green-tea-cafe-operations-kit?label=Download%20Spec%20Card%20%26%20CSVs&color=2f5a3e)](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/tag/v1.1.0)
-[![Datasets: 56 Verified Rows](https://img.shields.io/badge/data-56%20verified%20rows-4a6d45)](#files-included)
+[![Release v1.2.0](https://img.shields.io/github/v/release/carrabre/japanese-green-tea-cafe-operations-kit?label=Download%20Spec%20Card%20%26%20CSVs&color=2f5a3e)](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/tag/v1.2.0)
+[![Datasets: 68 Rows](https://img.shields.io/badge/data-68%20rows-4a6d45)](#files-included)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2f5a3e)](LICENSE)
 
 Clean, machine-readable CSV & JSON operational datasets — plus a printable back-of-house barista & kitchen spec card PNG — for **US cafés, coffee shops, restaurants, hotels, corporate offices, and specialty grocery stores** sourcing wholesale loose-leaf Japanese green tea (sencha).
 
 Compiled from primary public **JETRO**, **MAFF**, **US FDA (21 CFR 1.279 & 101.9)**, **USITC HTSUS Chapter 9**, **Tokyo Metropolitan Government**, and **Nakamura Tokichi** references.
 
+- [How long does 1 kg last?](#how-long-does-1-kg-of-green-tea-last) Compare 12 menus by full service days and leftover grams.
 - **Download printable back-of-house spec card PNG:** [`cafe-sencha-wholesale-spec-card.png`](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit/releases/download/v1.1.0/cafe-sencha-wholesale-spec-card.png)
 - **Interactive Monthly Volume Planner & Quote Desk:** [prefecturestea.com/wholesale](https://www.prefecturestea.com/wholesale) ([Markdown spec](https://www.prefecturestea.com/wholesale.md))
 - **Interactive `$/kg` & `$/lb` Leaf Cost-per-Cup Calculator:** [prefecturestea.com/wholesale#cost-per-cup](https://www.prefecturestea.com/wholesale#cost-per-cup)
@@ -39,6 +40,26 @@ Full machine-readable specification in [`data/us-wholesale-sencha-supplier-spec.
 | **Kyushu Loose Leaf Origins** | **Fukuoka** deep-steamed (*fukamushi*, 40 s steep) & **Miyazaki** Nichinan-Midori (60 s steep) | [Origin Comparison](https://www.prefecturestea.com/learn/fukuoka-vs-miyazaki-sencha) |
 | **US Business Channels** | Cafés, coffee shops, sushi & ramen restaurants, hotels, corporate offices, spas & specialty retail | [Wholesale Hub](https://www.prefecturestea.com/wholesale) |
 | **Per-Kg Pricing & Pack Sizes** | Confirmed by quote via online form or email (no hidden minimum beyond 1 kg) | [Request Quote](https://www.prefecturestea.com/wholesale#request-quote) |
+
+---
+
+## How long does 1 kg of green tea last?
+
+Count the days you serve tea. At 40 breakfast pots a day, a hotel uses a kilogram in five mornings. An office making 50 lighter mugs a day gets six full workdays and has 100 g left.
+
+| Daily service | Dry leaf per day | Full days from 1 kg | Leaf left | Leaf for 7 service days |
+| --- | ---: | ---: | ---: | ---: |
+| [Coffee shop](https://www.prefecturestea.com/learn/japanese-green-tea-for-coffee-shops) · 10 hot pots at 5 g and 2 L cold brew at 10 g/L | 70 g | 14 | 20 g | 490 g |
+| [Restaurant](https://www.prefecturestea.com/learn/wholesale-green-tea-for-restaurants) · 10 L cold brew at 10 g/L | 100 g | 10 | 0 g | 700 g |
+| [Iced tea dispenser](https://www.prefecturestea.com/learn/bulk-iced-green-tea-for-restaurants) · one 3 US gallon batch at 114 g | 114 g | 8 | 88 g | 798 g |
+| [Office](https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels) · 50 mugs at 3 g | 150 g | 6 | 100 g | 1,050 g |
+| [Hotel breakfast](https://www.prefecturestea.com/learn/bulk-green-tea-for-offices-and-hotels) · 40 pots at 5 g | 200 g | 5 | 0 g | 1,400 g |
+
+Divide the dry tea on hand by the grams you use each day and round down. For [orders by the pound](https://www.prefecturestea.com/learn/cups-per-pound-of-loose-leaf-green-tea), multiply pounds by 453.59237 first. Cold brew volumes refer to water before straining. Allow extra for tastings, spills and water held by the leaves.
+
+**Splitting the order between two teas?** Work out each supply separately. In the coffee shop example, using 500 g only for hot pots at 50 g per day gives 10 days. Using the other 500 g only for cold brew at 20 g per day gives 25 days. Both drinks stay on the menu for 10 full days before the hot tea runs out.
+
+Download all 12 menus as [CSV](data/sencha-service-days.csv) or [JSON](data/sencha-service-days.json), or [calculate your own order](https://www.prefecturestea.com/wholesale#mixed-menu).
 
 ---
 
@@ -81,6 +102,7 @@ Steep in carbon-filtered cold water for **8–10 hours refrigerated**, strain cl
 | [`data/sencha-yields-lb-and-kg.csv`](data/sencha-yields-lb-and-kg.csv) / [`.json`](data/sencha-yields-lb-and-kg.json) | 8 | Exact loose leaf serving yields per 1 lb & 1 kg across hot pots, re-steeps, cold brew, and 50 g packs |
 | [`data/delivered-cost-per-cup-benchmarks.csv`](data/delivered-cost-per-cup-benchmarks.csv) / [`.json`](data/delivered-cost-per-cup-benchmarks.json) | 10 | Illustrative `$40–$120/kg` & `$20–$60/lb` quote-comparison arithmetic (`$/lb × 2.2046 = $/kg`) |
 | [`data/restaurant-cold-brew-batches.csv`](data/restaurant-cold-brew-batches.csv) / [`.json`](data/restaurant-cold-brew-batches.json) | 8 | JETRO 10–15 g/L cold brew scaled from 1 L to 5-gallon dispensers & monthly foodservice kg |
+| [`data/sencha-service-days.csv`](data/sencha-service-days.csv) / [`.json`](data/sencha-service-days.json) | 12 | Full days per kilogram, grams left over and quantities for seven service days |
 | [`data/monthly-business-volume-scenarios.csv`](data/monthly-business-volume-scenarios.csv) / [`.json`](data/monthly-business-volume-scenarios.json) | 12 | Monthly kg & lb planning scenarios for coffee shops, cafés, restaurants, offices, hotels, and grocers |
 | [`data/us-green-tea-import-and-retail-compliance.csv`](data/us-green-tea-import-and-retail-compliance.csv) / [`.json`](data/us-green-tea-import-and-retail-compliance.json) | 10 | Verified FDA Facility Registration, `21 CFR 1.279` Prior Notice timings, FSVP, `21 CFR 101.9(j)(4)` labeling, HTS `0902`, and `$800` de minimis status |
 | [`data/us-wholesale-sencha-supplier-spec.csv`](data/us-wholesale-sencha-supplier-spec.csv) / [`.json`](data/us-wholesale-sencha-supplier-spec.json) | 8 | Prefectures US wholesale specification: 1 kg MOQ (split 500 g each), tasting pack credit, 2-business-day California dispatch, Kyushu origins, and quote desk |
